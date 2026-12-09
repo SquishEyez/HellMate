@@ -1,0 +1,21 @@
+alias chess_undo "netevent chess_undo"
+alias chess_draw "netevent chess_draw"
+alias chess_resign "netevent chess_resign"
+alias chess_new "event chess_key_new"
+alias chess_view "netevent chess_view"
+alias chess_togglehelp "event chess_key_help"
+
+addkeysection "Hellmate Chess" HellmateKeys
+addmenukey "Take back move (ask in network games)" chess_undo
+addmenukey "Offer / accept a draw" chess_draw
+addmenukey "Resign (press twice)" chess_resign
+addmenukey "New game / rematch" chess_new
+addmenukey "Change view" chess_view
+addmenukey "Show / hide controls" chess_togglehelp
+
+defaultbind u chess_undo
+defaultbind o chess_draw
+defaultbind r chess_resign
+defaultbind n chess_new
+defaultbind v chess_view
+defaultbind h chess_togglehelp

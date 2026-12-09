@@ -1,0 +1,15 @@
+// Game settings (the host's values are used in network games)
+server int chess_mode = 0;            // 0 you White vs AI, 1 you Black vs AI, 2 hotseat, 3 AI vs AI, 4 random colour vs AI
+server int chess_depth = 3;           // AI strength 1..5 (Pushover .. Brutal)
+server int chess_clock = 0;           // 0 off, 1 1+0, 2 3+2, 3 5+0, 4 5+3, 5 10+0, 6 10+5, 7 15+10, 8 30+0
+server bool chess_hotseat_flip = true; // hotseat: swing the view round to the side to move
+
+// Per-player preferences
+user bool chess_minimap = true;
+user int chess_help = 1;              // 0 only with H, 1 first 30 seconds of a game, 2 always
+user bool chess_autoqueen = false;    // skip the promotion picker and always make a queen
+user bool chess_startmenu = true;     // open the New Game menu when a single-player game starts
+
+// Developer
+server noarchive int chess_devtest = 0;      // 1 self-test, 2 scripted hotseat game, 3 scripted network game
+server noarchive bool chess_syncdebug = false; // print a state fingerprint every second (network debugging)
