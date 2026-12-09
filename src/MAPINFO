@@ -1,0 +1,26 @@
+gameinfo
+{
+	PlayerClasses = "ChessPlayer"
+	AddEventHandlers = "ChessHandler"
+	TitleMusic = "D_DM2TTL"
+	StatusBarClass = "ChessStatusBar"
+}
+
+clearepisodes
+episode MAP01
+{
+	name = "Hellmate"
+	key = "h"
+	noskillmenu
+}
+
+map MAP01 "The Board of Hell"
+{
+	levelnum = 1
+	sky1 = "SKY3", 0
+	music = "D_STALKS"
+	next = "MAP01"
+	nointermission
+	noautosavehint
+	allowfreelook
+}

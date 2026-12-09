@@ -1,0 +1,5 @@
+# Windows launch scripts need CRLF line endings; everything else LF
+*.bat text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.zs  text eol=lf

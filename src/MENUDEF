@@ -1,0 +1,80 @@
+AddOptionMenu "OptionsMenu"
+{
+	StaticText " "
+	Submenu "Hellmate Chess Options", "HellmateOptions"
+}
+
+OptionValue "HellmateModes"
+{
+	0, "You (White) vs the AI"
+	1, "You (Black) vs the AI"
+	4, "You (random colour) vs the AI"
+	2, "Hotseat: two players, one PC"
+	3, "AI vs AI (watch)"
+}
+
+OptionValue "HellmateDepths"
+{
+	1, "Pushover"
+	2, "Easy"
+	3, "Normal"
+	4, "Hard"
+	5, "Brutal"
+}
+
+OptionValue "HellmateClocks"
+{
+	0, "No clock"
+	1, "1 minute"
+	2, "3 min + 2 sec a move"
+	3, "5 minutes"
+	4, "5 min + 3 sec a move"
+	5, "10 minutes"
+	6, "10 min + 5 sec a move"
+	7, "15 min + 10 sec a move"
+	8, "30 minutes"
+}
+
+OptionValue "HellmateHelp"
+{
+	0, "Only when H is pressed"
+	1, "First 30 seconds"
+	2, "Always"
+}
+
+OptionMenu "HellmateNewGame"
+{
+	Title "HELLMATE - NEW GAME"
+	StaticText "Chess in the Doom engine, by Squisheyez", 1
+	StaticText " "
+	Option "Play", "chess_mode", "HellmateModes"
+	Option "AI strength", "chess_depth", "HellmateDepths"
+	Option "Chess clock (two-player games)", "chess_clock", "HellmateClocks"
+	Option "Hotseat: turn the view each move", "chess_hotseat_flip", "OnOff"
+	StaticText " "
+	Command "Start game", "netevent chess_new; closemenu"
+	StaticText " "
+	StaticText "Network games start automatically when two", 1
+	StaticText "players connect (gzdoom -host 2 / -join).", 1
+	StaticText "The host's clock setting is used.", 1
+}
+
+OptionMenu "HellmateOptions"
+{
+	Title "HELLMATE OPTIONS"
+	StaticText "Hellmate 1.0 - by Squisheyez", 1
+	StaticText " "
+	Submenu "New game...", "HellmateNewGame"
+	StaticText " "
+	Option "Mini board on HUD", "chess_minimap", "OnOff"
+	Option "Controls help", "chess_help", "HellmateHelp"
+	Option "Always promote to a queen", "chess_autoqueen", "OnOff"
+	Option "Open New Game menu at start", "chess_startmenu", "OnOff"
+	StaticText " "
+	Control "Take back", "chess_undo"
+	Control "Offer / accept draw", "chess_draw"
+	Control "Resign", "chess_resign"
+	Control "New game / rematch", "chess_new"
+	Control "Change view", "chess_view"
+	Control "Show / hide controls", "chess_togglehelp"
+}
