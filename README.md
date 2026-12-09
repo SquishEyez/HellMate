@@ -56,11 +56,11 @@ Or use the included launch scripts (see *Launch scripts* below).
 | **N**              | New game menu (network games: ask for a new game)       |
 | **H**              | Show or hide the controls                               |
 
-All of these can be rebound in *Options â†’ Customize Controls â†’ Hellmate Chess*.
+All of these can be rebound in *Options → Customize Controls → Hellmate Chess*.
 
 **Promotion:** when a pawn reaches the last rank, the four choices (Arch-vile,
 Mancubus, Revenant, Pinky) appear in front of you. Aim at one and fire.
-(*Options â†’ Hellmate Chess Options â†’ Always promote to a queen* skips this.)
+(*Options → Hellmate Chess Options → Always promote to a queen* skips this.)
 
 **Floor colours:** gold = selected piece, green orb = a move, red brackets = a
 capture, blue = the last move, red glow = a king in check.
@@ -174,6 +174,6 @@ players' logs to find a desync.
 
 ## Licence
 
-GPL-3.0-or-later. See `LICENSE`.
+MIT. See `LICENSE`.
 
 Hellmate by Squisheyez.
